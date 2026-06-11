@@ -1,0 +1,75 @@
+{
+  "name": "Рядом — спокойный собеседник",
+  "short_name": "Рядом",
+  "description": "Спокойный собеседник с памятью и дневником смыслов.",
+  "lang": "ru",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone",
+    "minimal-ui",
+    "browser"
+  ],
+  "background_color": "#f7f7f5",
+  "theme_color": "#f7f7f5",
+  "orientation": "any",
+  "prefer_related_applications": false,
+  "categories": [
+    "productivity",
+    "lifestyle",
+    "health"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Пульс",
+      "short_name": "Пульс",
+      "description": "Быстро выбрать состояние",
+      "url": "./index.html#pulse",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Дневник смыслов",
+      "short_name": "Дневник",
+      "description": "Открыть дневник смыслов",
+      "url": "./index.html#journal",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
